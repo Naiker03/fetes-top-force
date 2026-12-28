@@ -63,5 +63,18 @@
   "fin": "2026-12-29T03:24:28Z",
   "vu": "2026-12-28T12:18:31Z",
   "img": true
+ },
+ {
+  "id": "tobi-whitephosphorus",
+  "nom": "whitephosphorus",
+  "alliance": "TOBI",
+  "cadeaux": 10,
+  "total": 20,
+  "x": 12,
+  "y": 697,
+  "approx": true,
+  "fin": "2026-12-29T09:57:09Z",
+  "vu": "2026-12-28T12:24:04Z",
+  "img": true
  }
 ]
