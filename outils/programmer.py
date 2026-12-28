@@ -6,7 +6,10 @@ for f in json.load(open(os.path.join(R, 'fetes.json'), encoding='utf-8')):
     if not f.get('fin') or f['alliance'] == 'GTG': continue
     fin = d.datetime.fromisoformat(f['fin'].replace('Z', '+00:00')).timestamp(); debut = int(fin - 12 * 3600)
     if fin < time.time() or abs(faits.get(f['id'], 0) - debut) < 300: continue  # déjà programmée
-    m = {'topic': 'fetes-top-force-naiker03', 'title': 'Fêtes Top Force', 'message': f"{f['nom']} [{f['alliance']}]"}
+    h = lambda t: time.strftime('%H:%M', time.localtime(t)); vu = d.datetime.fromisoformat(f['vu'].replace('Z', '+00:00')).timestamp()
+    c, u = f"{f['cadeaux']}/{f['total']}", f"X {f['x']}, Y {f['y']}"
+    m = {'topic': 'fetes-top-force-naiker03', 'title': f"Fête récupérable / Party to claim: {f['nom']} [{f['alliance']}]", 'tags': ['gift'], 'priority': 4,
+         'click': 'https://naiker03.github.io/fetes-top-force/', 'message': f"{u}\n{c} cadeaux vus à {h(vu)}, finit à {h(fin)} (heure belge).\n{c} gifts seen at {h(vu)}, ends at {h(fin)} (Belgian time)."}
     if debut > time.time() + 15: m['delay'] = str(debut)
     r = json.load(urllib.request.urlopen(urllib.request.Request('https://ntfy.sh/', json.dumps(m).encode(), {'Content-Type': 'application/json', 'User-Agent': 'fetes-top-force'}), timeout=15))
     faits[f['id']] = debut; json.dump(faits, open(E, 'w'), indent=1); print(f['nom'], time.strftime('%d/%m %H:%M', time.localtime(r['time'])))
