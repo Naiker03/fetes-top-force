@@ -1,0 +1,60 @@
+[
+ {
+  "id": "wwa-colonelboooom",
+  "nom": "ColonelBoooom",
+  "alliance": "wwa",
+  "cadeaux": 19,
+  "x": 619,
+  "y": 975,
+  "approx": true,
+  "fin": "2026-12-28T17:46:48Z",
+  "vu": "2026-12-28T00:17:37Z",
+  "total": 20,
+  "img": true
+ },
+ {
+  "id": "fafo-theroyal",
+  "nom": "TheRoyal",
+  "alliance": "FAFO",
+  "cadeaux": 5,
+  "x": 445,
+  "y": 486,
+  "approx": true,
+  "fin": "2026-12-28T22:00:21Z",
+  "vu": "2026-12-27T23:53:35Z",
+  "total": 20,
+  "img": true
+ },
+ {
+  "id": "fafo-wally-nr1",
+  "nom": "wally Nr1",
+  "alliance": "FAFO",
+  "cadeaux": 7,
+  "x": 438,
+  "y": 532,
+  "approx": true,
+  "fin": "2026-12-28T22:19:41Z",
+  "vu": "2026-12-27T23:53:21Z",
+  "total": 20,
+  "img": true
+ },
+ {
+  "id": "gtg-aidantargaryen",
+  "nom": "AidanTargaryen",
+  "alliance": "GTG",
+  "cadeaux": 3,
+  "fin": "2026-12-28T22:49:48Z",
+  "vu": "2026-12-27T23:50:45Z",
+  "total": 20,
+  "img": true
+ },
+ {
+  "id": "gtg-redsox45",
+  "nom": "Redsox45",
+  "alliance": "GTG",
+  "fin": null,
+  "vu": "2026-12-27T23:51:02Z",
+  "total": 20,
+  "img": true
+ }
+]

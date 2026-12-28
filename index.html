@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Fêtes Top Force</title>
+<meta name="description" content="Fêtes de Noël trouvées sur la carte de Top Force, avec temps restant. Top Force Christmas parties with time left.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150a10);--ink:light-dark(#23131a,#fbeff0);--mut:light-dark(#6d5860,#c3a9b0);--line:light-dark(#ecdfe1,#3b222b);--red:#b51f2e;--go:light-dark(#0f7a3d,#5fdc8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff;overflow:hidden}
+header>div,main{max-width:760px;margin:auto;padding:0 max(18px,4vw)}
+header>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);align-items:end;gap:12px}
+h1,h2,.t{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(32px,9vw,52px);margin:28px 0 10px}header p{margin:0 0 28px}nav{max-width:760px;margin:auto;padding:10px max(18px,4vw) 0;display:flex;gap:8px;justify-content:flex-end}nav button{min-height:44px;padding:0 14px;border:2px solid #fff;border-radius:22px;background:none;color:#fff;font:700 15px Nunito,sans-serif;cursor:pointer}nav [aria-pressed=true]{background:#fff;color:#a01826}header :focus-visible{outline-color:#fff}svg{display:block;width:100%}
+main{padding-block:8px 48px}h2{font-size:25px;margin:30px 0 2px}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-content:center;gap:2px 14px;padding:15px 0;border-bottom:1px solid var(--line)}
+b{font-weight:900;font-size:18px;overflow-wrap:anywhere}.t{font-size:27px;font-variant-numeric:tabular-nums;text-align:right}
+small{font-size:14px;color:var(--mut)}li small:last-child{text-align:right}.go .t{color:var(--go)}
+li button{grid-row:1/3;width:96px;height:96px;padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--line);cursor:zoom-in}li img,dialog img{display:block;width:100%;height:100%;object-fit:cover}li b,li .t{align-self:end}
+dialog{border:0;padding:0;border-radius:18px;overflow:hidden;width:min(92vw,480px);background:none;cursor:zoom-out}dialog::backdrop{background:#000b}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:440px){li{grid-template-columns:84px minmax(0,1fr)}li button{grid-row:1/5;width:84px;height:84px}li .t,li small:last-child{text-align:left}}
+.vide,#etat{color:var(--mut);margin:8px 0}
+</style></head><body>
+<header><nav aria-label="Langue / Language"><button id="fr" lang="fr">Français</button><button id="en" lang="en">English</button></nav><div><div><h1 id="titre">Fêtes Top Force</h1><p id="resume">Chargement…</p></div>
+<svg viewBox="0 0 220 200" role="img" aria-label="Boule à neige de Noël"><path d="M20 200 40 96l18 60 14-92 22 80h50l20-88 16 90 16-52 22 106z" fill="#7cc4ee"/><path d="M72 64l22 80H76zM164 56l16 90h-12z" fill="#4c97cf"/><circle cx="116" cy="112" r="74" fill="#dff3ff"/><path d="M116 38a74 74 0 0 1 72 92c-26-6-60-30-72-92z" fill="#5cae3c"/><path d="M44 126q72-34 144 6a74 74 0 0 1-144-6z" fill="#e2373f"/><path d="M96 122l20-46 20 46z" fill="#2e8b3d"/><path d="M101 100l15-34 15 34z" fill="#43a84f"/><circle cx="116" cy="64" r="6" fill="#ffd23f"/><path d="M138 128h30v26h-30z" fill="#ffc42e"/><path d="M150 128h6v26h-6zM138 137h30v5h-30z" fill="#b51f2e"/><path d="M62 82q12-30 40-34" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><g fill="#fff"><circle cx="70" cy="110" r="3"/><circle cx="88" cy="88" r="3"/><circle cx="150" cy="78" r="3"/><circle cx="166" cy="106" r="3"/><circle cx="26" cy="172" r="20"/><circle cx="26" cy="146" r="13"/><path d="M0 200q110-34 220 0z"/></g><circle cx="22" cy="144" r="2"/><circle cx="31" cy="144" r="2"/><path d="M26 148l12 3-12 3z" fill="#ff8a1f"/></svg></div></header>
+<main><p id="etat" role="status"></p><p id="regle" class="vide"></p><div id="listes"></div></main><dialog id="grand" aria-label="Capture agrandie"><img id="gi" alt=""></dialog>
+<script>{
+const MOI='GTG',H=36e5,$=i=>document.getElementById(i);
+const T={fr:{t:'Fêtes Top Force',g:['À récupérer maintenant','Bientôt récupérables','Autres fêtes'],v:'Aucune pour le moment.',n:n=>n?n+' à récupérer maintenant':'Rien à récupérer pour l’instant',vers:'vers ',inc:'position inconnue',cad:'cadeaux ',nl:'délai non lu',des:'dès ',fin:'finit ',maj:'Dernier relevé : ',err:'Lecture impossible, nouvel essai dans une minute.',regle:'Cadeaux récupérables quand il reste moins de 12 h, hors alliance GTG. Le nombre de cadeaux date du relevé.',zoom:'Agrandir la capture : ',alt:'Fête sur la carte : ',vide:'Aucune fête enregistrée.'},
+en:{t:'Top Force parties',g:['Claim now','Claimable soon','Other parties'],v:'None right now.',n:n=>n?n+' to claim now':'Nothing to claim right now',vers:'near ',inc:'unknown position',cad:'gifts ',nl:'time not read',des:'from ',fin:'ends ',maj:'Last sighting: ',err:'Could not load, trying again in a minute.',regle:'Gifts can be claimed when less than 12 h remain, outside the GTG alliance. Gift counts date from the sighting.',zoom:'Enlarge screenshot: ',alt:'Party on the map: ',vide:'No party recorded.'}};
+let L=(navigator.language||'').startsWith('fr')?'fr':'en',F=null,cle='',tops=[],panne=false;try{L=T[localStorage.langue]?localStorage.langue:L}catch(e){}
+const f=s=>{s=Math.max(0,Math.floor(s/1e3));return[s/3600,s/60%60,s%60].map(n=>String(Math.floor(n)).padStart(2,'0')).join(':')};
+const el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+const heure=d=>new Date(d).toLocaleString(L==='fr'?'fr-BE':'en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'});
+function groupes(n){const v=F.filter(p=>!p.fin||p.fin>n).sort((a,b)=>(a.fin||1/0)-(b.fin||1/0)),a=v.filter(p=>p.alliance!==MOI&&p.fin);
+ return[a.filter(p=>p.fin-n<12*H),a.filter(p=>p.fin-n>=12*H),v.filter(p=>p.alliance===MOI||!p.fin)]}
+function ligne(p,k){const t=T[L],li=el('li',''),d=el('div','','t'),v=el('button','');tops.push([d,p]);
+ if(p.img){v.type='button';v.setAttribute('aria-label',t.zoom+p.nom);const i=el('img','');i.src='img/'+encodeURIComponent(p.id)+'.jpg?'+(Date.parse(p.vu)||0);i.alt=t.alt+p.nom;i.loading='lazy';v.append(i);v.onclick=()=>{$('gi').src=i.src;$('gi').alt=i.alt;$('grand').showModal()}}else v.disabled=true;
+ li.append(v,el('b',p.nom+(p.alliance?' ['+p.alliance+']':'')),d,el('small',(p.x!=null?(p.approx?t.vers:'')+'X '+p.x+', Y '+p.y:t.inc)+(p.cadeaux!=null?' · '+t.cad+p.cadeaux+'/'+p.total:'')),el('small',!p.fin?t.nl:k===1?t.des+heure(p.fin-12*H):t.fin+heure(p.fin)));return li}
+function dessine(){const t=T[L];if(!F)return;const n=Date.now(),g=groupes(n),k=L+JSON.stringify(g);
+ if(k!==cle){cle=k;tops=[];$('listes').replaceChildren(...g.map((l,i)=>{const s=el('section','');s.append(el('h2',t.g[i]));if(!l.length)s.append(el('p',t.v,'vide'));else{const u=el('ul','',i?'':'go');u.append(...l.map(p=>ligne(p,i)));s.append(u)}return s}));$('resume').textContent=t.n(g[0].length)}
+ for(const[d,p]of tops)d.textContent=p.fin?f(p.fin-n):'?'}
+function langue(l){L=l;document.documentElement.lang=l;document.title=$('titre').textContent=T[l].t;$('regle').textContent=T[l].regle;for(const x of['fr','en'])$(x).setAttribute('aria-pressed',x===l);etat();dessine()}
+function etat(){const m=(F||[]).map(p=>Date.parse(p.vu)).filter(Boolean);$('etat').textContent=panne?T[L].err:!F?'':m.length?T[L].maj+heure(Math.max(...m)):T[L].vide}
+async function charge(){try{const r=await fetch('fetes.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;F=(await r.json()).map(p=>({...p,fin:p.fin?Date.parse(p.fin):null}));panne=false}catch(e){panne=true}etat();dessine()}
+for(const x of['fr','en'])$(x).onclick=()=>{try{localStorage.langue=x}catch(e){}langue(x)};
+$('grand').onclick=()=>$('grand').close();langue(L);charge();setInterval(charge,60000);setInterval(dessine,1000);
+}</script></body></html>
