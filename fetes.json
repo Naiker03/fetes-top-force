@@ -102,5 +102,18 @@
   "fin": "2026-12-29T09:56:33Z",
   "vu": "2026-12-28T12:52:16Z",
   "img": true
+ },
+ {
+  "id": "fft-warriorazerty",
+  "nom": "Warriorazerty",
+  "alliance": "FFT",
+  "cadeaux": 9,
+  "total": 20,
+  "x": 269,
+  "y": 22,
+  "approx": true,
+  "fin": "2026-12-29T11:04:10Z",
+  "vu": "2026-12-28T13:02:00Z",
+  "img": true
  }
 ]
