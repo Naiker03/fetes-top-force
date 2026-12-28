@@ -21,11 +21,12 @@ small{font-size:14px;color:var(--mut)}li small:last-child{text-align:right}.go .
 li button{grid-row:1/3;width:96px;height:96px;padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--line);cursor:zoom-in}li img,dialog img{display:block;width:100%;height:100%;object-fit:cover}li b,li .t{align-self:end}
 dialog{border:0;padding:0;border-radius:18px;overflow:hidden;width:min(92vw,480px);background:none;cursor:zoom-out}dialog::backdrop{background:#000b}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 @media(max-width:440px){li{grid-template-columns:84px minmax(0,1fr)}li button{grid-row:1/5;width:84px;height:84px}li .t,li small:last-child{text-align:left}}
+#nb{min-height:48px;padding:0 20px;border:0;border-radius:24px;background:var(--red);color:#fff;font:700 16px Nunito,sans-serif;cursor:pointer}#nc{width:100%;margin-top:12px;font-size:16px}
 .vide,#etat{color:var(--mut);margin:8px 0}
 </style></head><body>
 <header><nav aria-label="Langue / Language"><button id="fr" lang="fr">Français</button><button id="en" lang="en">English</button></nav><div><div><h1 id="titre">Fêtes Top Force</h1><p id="resume">Chargement…</p></div>
 <svg viewBox="0 0 220 200" role="img" aria-label="Boule à neige de Noël"><path d="M20 200 40 96l18 60 14-92 22 80h50l20-88 16 90 16-52 22 106z" fill="#7cc4ee"/><path d="M72 64l22 80H76zM164 56l16 90h-12z" fill="#4c97cf"/><circle cx="116" cy="112" r="74" fill="#dff3ff"/><path d="M116 38a74 74 0 0 1 72 92c-26-6-60-30-72-92z" fill="#5cae3c"/><path d="M44 126q72-34 144 6a74 74 0 0 1-144-6z" fill="#e2373f"/><path d="M96 122l20-46 20 46z" fill="#2e8b3d"/><path d="M101 100l15-34 15 34z" fill="#43a84f"/><circle cx="116" cy="64" r="6" fill="#ffd23f"/><path d="M138 128h30v26h-30z" fill="#ffc42e"/><path d="M150 128h6v26h-6zM138 137h30v5h-30z" fill="#b51f2e"/><path d="M62 82q12-30 40-34" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><g fill="#fff"><circle cx="70" cy="110" r="3"/><circle cx="88" cy="88" r="3"/><circle cx="150" cy="78" r="3"/><circle cx="166" cy="106" r="3"/><circle cx="26" cy="172" r="20"/><circle cx="26" cy="146" r="13"/><path d="M0 200q110-34 220 0z"/></g><circle cx="22" cy="144" r="2"/><circle cx="31" cy="144" r="2"/><path d="M26 148l12 3-12 3z" fill="#ff8a1f"/></svg></div></header>
-<main><p id="etat" role="status"></p><p id="regle" class="vide"></p><div id="listes"></div></main><dialog id="grand" aria-label="Capture agrandie"><img id="gi" alt=""></dialog>
+<main><p id="etat" role="status"></p><p id="regle" class="vide"></p><section id="notif" hidden><h2>Notifications</h2><p id="nt">Active les notifications sur ce téléphone, puis copie le code et donne-le à Claude.</p><button id="nb">Activer les notifications</button><textarea id="nc" readonly hidden rows="4" aria-label="Code d’inscription"></textarea></section><div id="listes"></div></main><dialog id="grand" aria-label="Capture agrandie"><img id="gi" alt=""></dialog>
 <script>{
 const MOI='GTG',H=36e5,$=i=>document.getElementById(i);
 const T={fr:{t:'Fêtes Top Force',g:['À récupérer maintenant','Bientôt récupérables','Autres fêtes'],v:'Aucune pour le moment.',n:n=>n?n+' à récupérer maintenant':'Rien à récupérer pour l’instant',vers:'vers ',inc:'position inconnue',cad:'cadeaux ',nl:'délai non lu',des:'dès ',fin:'finit ',maj:'Dernier relevé : ',err:'Lecture impossible, nouvel essai dans une minute.',regle:'Cadeaux récupérables quand il reste moins de 12 h, hors alliance GTG. Le nombre de cadeaux date du relevé.',zoom:'Agrandir la capture : ',alt:'Fête sur la carte : ',vide:'Aucune fête enregistrée.'},
@@ -46,5 +47,14 @@ function langue(l){L=l;document.documentElement.lang=l;document.title=$('titre')
 function etat(){const m=(F||[]).map(p=>Date.parse(p.vu)).filter(Boolean);$('etat').textContent=panne?T[L].err:!F?'':m.length?T[L].maj+heure(Math.max(...m)):T[L].vide}
 async function charge(){try{const r=await fetch('fetes.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;F=(await r.json()).map(p=>({...p,fin:p.fin?Date.parse(p.fin):null}));panne=false}catch(e){panne=true}etat();dessine()}
 for(const x of['fr','en'])$(x).onclick=()=>{try{localStorage.langue=x}catch(e){}langue(x)};
+// Inscription aux notifications : visible seulement avec #notif dans l'adresse
+const montre=()=>{$('notif').hidden=location.hash!=='#notif'};montre();addEventListener('hashchange',montre);
+$('nb').onclick=async()=>{const n=$('nt'),c=$('nc');try{
+ if(c.value){try{await navigator.clipboard.writeText(c.value);n.textContent='Code copié. Colle-le à Claude.'}catch(e){c.select();n.textContent='Copie le code ci-dessous.'}return}
+ if(!('PushManager' in window))throw Error('ce navigateur ne gère pas les notifications, utilise Chrome');
+ if(await Notification.requestPermission()!=='granted')throw Error('autorisation refusée, à changer dans les réglages du site');
+ await navigator.serviceWorker.register('sw.js');const r=await navigator.serviceWorker.ready,k=Uint8Array.from(atob('BAAS0RpGvZDqmzeYVRqSdPR-7nNHi5RJxYIloRknVvt44MPLdjOo0iMaPLwkLwGYVo4UjClwqGi6tXuFDuDiBlA'.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0));
+ const a=await r.pushManager.getSubscription()||await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k});
+ c.value=JSON.stringify(a);c.hidden=false;$('nb').textContent='Copier le code';n.textContent='Notifications autorisées. Copie ce code et donne-le à Claude, à personne d’autre.'}catch(e){n.textContent='Impossible : '+e.message}};
 $('grand').onclick=()=>$('grand').close();langue(L);charge();setInterval(charge,60000);setInterval(dessine,1000);
 }</script></body></html>
