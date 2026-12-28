@@ -26,19 +26,6 @@
   "img": true
  },
  {
-  "id": "fafo-wally-nr1",
-  "nom": "wally Nr1",
-  "alliance": "FAFO",
-  "cadeaux": 7,
-  "x": 438,
-  "y": 532,
-  "approx": true,
-  "fin": "2026-12-28T22:19:41Z",
-  "vu": "2026-12-27T23:53:21Z",
-  "total": 20,
-  "img": true
- },
- {
   "id": "gtg-aidantargaryen",
   "nom": "AidanTargaryen",
   "alliance": "GTG",
@@ -59,6 +46,19 @@
   "approx": true,
   "fin": "2026-12-28T23:48:42Z",
   "vu": "2026-12-28T00:29:49Z",
+  "img": true
+ },
+ {
+  "id": "fafo-wally-nr1",
+  "nom": "wally Nr1",
+  "alliance": "FAFO",
+  "cadeaux": 3,
+  "total": 20,
+  "x": 438,
+  "y": 532,
+  "approx": true,
+  "fin": "2026-12-28T22:19:41Z",
+  "vu": "2026-12-28T00:30:55Z",
   "img": true
  }
 ]
