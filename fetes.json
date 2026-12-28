@@ -63,5 +63,18 @@
   "fin": "2026-12-28T22:00:21Z",
   "vu": "2026-12-28T00:32:42Z",
   "img": true
+ },
+ {
+  "id": "sdr-felipe2002s",
+  "nom": "Felipe2002s",
+  "alliance": "SDR",
+  "cadeaux": 18,
+  "total": 20,
+  "x": 762,
+  "y": 347,
+  "approx": true,
+  "fin": "2026-12-28T22:02:46Z",
+  "vu": "2026-12-28T00:37:02Z",
+  "img": true
  }
 ]
