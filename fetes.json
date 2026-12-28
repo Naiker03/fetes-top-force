@@ -89,5 +89,18 @@
   "fin": "2026-12-29T08:33:53Z",
   "vu": "2026-12-28T12:25:53Z",
   "img": true
+ },
+ {
+  "id": "uugk-kommandant64082422",
+  "nom": "Kommandant64082422",
+  "alliance": "uUgK",
+  "cadeaux": 19,
+  "total": 20,
+  "x": 380,
+  "y": 214,
+  "approx": true,
+  "fin": "2026-12-29T09:56:33Z",
+  "vu": "2026-12-28T12:52:16Z",
+  "img": true
  }
 ]
