@@ -156,5 +156,33 @@
   "vu": "2026-12-28T22:16:15Z",
   "img": true,
   "serveur": 89
+ },
+ {
+  "id": "s89-ukra-ritsu",
+  "nom": "リッッッツ",
+  "alliance": "UkRA",
+  "cadeaux": 5,
+  "total": 20,
+  "x": 125,
+  "y": 691,
+  "approx": true,
+  "fin": "2026-12-29T12:01:42Z",
+  "vu": "2026-12-28T22:21:33Z",
+  "img": true,
+  "serveur": 89
+ },
+ {
+  "id": "s89-tzxd-blackhunter22",
+  "nom": "blackhunter22",
+  "alliance": "tzxD",
+  "cadeaux": 4,
+  "total": 20,
+  "x": 934,
+  "y": 694,
+  "approx": true,
+  "fin": null,
+  "vu": "2026-12-28T22:20:54Z",
+  "img": true,
+  "serveur": 89
  }
 ]
