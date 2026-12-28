@@ -13,19 +13,6 @@
   "img": true
  },
  {
-  "id": "fafo-theroyal",
-  "nom": "TheRoyal",
-  "alliance": "FAFO",
-  "cadeaux": 5,
-  "x": 445,
-  "y": 486,
-  "approx": true,
-  "fin": "2026-12-28T22:00:21Z",
-  "vu": "2026-12-27T23:53:35Z",
-  "total": 20,
-  "img": true
- },
- {
   "id": "gtg-aidantargaryen",
   "nom": "AidanTargaryen",
   "alliance": "GTG",
@@ -72,6 +59,19 @@
   "approx": true,
   "fin": "2026-12-28T14:00:13Z",
   "vu": "2026-12-28T00:32:25Z",
+  "img": true
+ },
+ {
+  "id": "fafo-theroyal",
+  "nom": "TheRoyal",
+  "alliance": "FAFO",
+  "cadeaux": 1,
+  "total": 20,
+  "x": 445,
+  "y": 486,
+  "approx": true,
+  "fin": "2026-12-28T22:00:21Z",
+  "vu": "2026-12-28T00:32:42Z",
   "img": true
  }
 ]
