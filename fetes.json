@@ -52,9 +52,13 @@
   "id": "gtg-redsox45",
   "nom": "Redsox45",
   "alliance": "GTG",
-  "fin": null,
-  "vu": "2026-12-27T23:51:02Z",
+  "cadeaux": 11,
   "total": 20,
+  "x": 556,
+  "y": 577,
+  "approx": true,
+  "fin": "2026-12-28T23:48:42Z",
+  "vu": "2026-12-28T00:29:49Z",
   "img": true
  }
 ]
