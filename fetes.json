@@ -76,5 +76,31 @@
   "fin": "2026-12-28T22:02:46Z",
   "vu": "2026-12-28T00:37:02Z",
   "img": true
+ },
+ {
+  "id": "fft-bradock3",
+  "nom": "Bradock3",
+  "alliance": "FFT",
+  "cadeaux": 14,
+  "total": 20,
+  "x": 298,
+  "y": 118,
+  "approx": true,
+  "fin": "2026-12-28T23:43:41Z",
+  "vu": "2026-12-28T00:44:18Z",
+  "img": true
+ },
+ {
+  "id": "giba-comandante64125825",
+  "nom": "Comandante64125825",
+  "alliance": "GiBa",
+  "cadeaux": null,
+  "total": 20,
+  "x": 75,
+  "y": 141,
+  "approx": true,
+  "fin": null,
+  "vu": "2026-12-28T00:44:03Z",
+  "img": true
  }
 ]
