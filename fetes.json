@@ -268,5 +268,19 @@
   "vu": "2026-12-28T22:48:36Z",
   "img": true,
   "serveur": 89
+ },
+ {
+  "id": "s89-zect-hentaihiro",
+  "nom": "hentaihiro",
+  "alliance": "ZECT",
+  "cadeaux": 9,
+  "total": 20,
+  "x": 661,
+  "y": 76,
+  "approx": true,
+  "fin": null,
+  "vu": "2026-12-28T22:49:16Z",
+  "img": true,
+  "serveur": 89
  }
 ]
