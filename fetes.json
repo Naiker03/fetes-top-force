@@ -240,5 +240,19 @@
   "vu": "2026-12-28T22:28:30Z",
   "img": true,
   "serveur": 89
+ },
+ {
+  "id": "s89-tzxd-comandante76558080",
+  "nom": "Comandante76558080",
+  "alliance": "tzxD",
+  "cadeaux": 17,
+  "total": 20,
+  "x": 634,
+  "y": 329,
+  "approx": true,
+  "fin": "2026-12-29T12:23:27Z",
+  "vu": "2026-12-28T22:38:18Z",
+  "img": true,
+  "serveur": 89
  }
 ]
