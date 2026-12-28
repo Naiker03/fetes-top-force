@@ -142,5 +142,19 @@
   "vu": "2026-12-28T22:10:24Z",
   "img": true,
   "serveur": 89
+ },
+ {
+  "id": "s89-uiq-nikejr",
+  "nom": "NikeJR",
+  "alliance": "Uiq",
+  "cadeaux": 17,
+  "total": 20,
+  "x": 252,
+  "y": 811,
+  "approx": true,
+  "fin": "2026-12-29T19:27:12Z",
+  "vu": "2026-12-28T22:16:15Z",
+  "img": true,
+  "serveur": 89
  }
 ]
