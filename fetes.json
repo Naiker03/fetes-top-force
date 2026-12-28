@@ -24,5 +24,18 @@
   "fin": "2026-12-29T09:48:39Z",
   "vu": "2026-12-28T12:10:09Z",
   "img": true
+ },
+ {
+  "id": "svk-rades",
+  "nom": "Rades",
+  "alliance": "SVK",
+  "cadeaux": 4,
+  "total": 20,
+  "x": 696,
+  "y": 942,
+  "approx": true,
+  "fin": "2026-12-29T10:25:50Z",
+  "vu": "2026-12-28T12:12:31Z",
+  "img": true
  }
 ]
