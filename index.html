@@ -29,7 +29,7 @@ figure{margin:0;position:sticky;top:16px}canvas{display:block;width:100%;aspect-
 .gros{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:0;border-radius:10px;background:var(--vert);color:#fff;font-weight:700;text-decoration:none}#plus{margin-top:16px}
 #lf li{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}#lf li>button{width:88px;height:88px;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--line)}#lf img,dialog img{display:block;width:100%;height:100%;object-fit:cover}#lf small{display:block}.t{font-size:28px;font-variant-numeric:tabular-nums}.go .t{color:var(--go)}
 dialog{border:0;padding:0;border-radius:14px;overflow:hidden;width:min(92vw,480px)}dialog::backdrop{background:#000b}
-@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}figure{position:static;order:-1}canvas{max-width:340px;margin:auto}}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.cols{gap:12px}.cols>div{display:contents}.outils{order:1}figure{position:static;order:2}#n{order:3;margin:0}#lb{order:4}#plus{order:5;justify-self:start}canvas{max-width:340px;margin:auto}}
 @media(max-width:440px){#lf li{grid-template-columns:76px minmax(0,1fr)}#lf li>button{width:76px;height:76px;grid-row:1/3}}
 </style></head><body>
 <header><div class="haut"><h1 id="titre"></h1><div class="lang" role="group" aria-label="Langue / Language"><button id="fr" lang="fr" aria-label="Français">FR</button><button id="en" lang="en" aria-label="English">EN</button></div></div>
