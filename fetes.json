@@ -60,5 +60,18 @@
   "fin": "2026-12-28T22:19:41Z",
   "vu": "2026-12-28T00:30:55Z",
   "img": true
+ },
+ {
+  "id": "gbfc-gabriel444",
+  "nom": "Gabriel444",
+  "alliance": "GBFC",
+  "cadeaux": 19,
+  "total": 20,
+  "x": 958,
+  "y": 481,
+  "approx": true,
+  "fin": "2026-12-28T14:00:13Z",
+  "vu": "2026-12-28T00:32:25Z",
+  "img": true
  }
 ]
