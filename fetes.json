@@ -76,5 +76,18 @@
   "fin": "2026-12-29T09:57:09Z",
   "vu": "2026-12-28T12:24:04Z",
   "img": true
+ },
+ {
+  "id": "tobi-thurkx2",
+  "nom": "THURKX2",
+  "alliance": "TOBI",
+  "cadeaux": 6,
+  "total": 20,
+  "x": 62,
+  "y": 679,
+  "approx": true,
+  "fin": "2026-12-29T08:33:53Z",
+  "vu": "2026-12-28T12:25:53Z",
+  "img": true
  }
 ]
