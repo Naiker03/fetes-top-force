@@ -184,5 +184,61 @@
   "vu": "2026-12-28T22:20:54Z",
   "img": true,
   "serveur": 89
+ },
+ {
+  "id": "s89-pol2-rogerjules",
+  "nom": "RogerJules",
+  "alliance": "pol2",
+  "cadeaux": 14,
+  "total": 20,
+  "x": 454,
+  "y": 557,
+  "approx": true,
+  "fin": "2026-12-29T22:05:39Z",
+  "vu": "2026-12-28T22:27:25Z",
+  "img": true,
+  "serveur": 89
+ },
+ {
+  "id": "s89-pol2-blackops88",
+  "nom": "BlackOps88",
+  "alliance": "pol2",
+  "cadeaux": 4,
+  "total": 20,
+  "x": 444,
+  "y": 576,
+  "approx": true,
+  "fin": "2026-12-29T15:50:11Z",
+  "vu": "2026-12-28T22:26:30Z",
+  "img": true,
+  "serveur": 89
+ },
+ {
+  "id": "s89-rgp-jiasiding",
+  "nom": "加斯丁",
+  "alliance": "RGP",
+  "cadeaux": 4,
+  "total": 20,
+  "x": 473,
+  "y": 574,
+  "approx": true,
+  "fin": "2026-12-29T15:40:58Z",
+  "vu": "2026-12-28T22:26:29Z",
+  "img": true,
+  "serveur": 89
+ },
+ {
+  "id": "s89-pol2-jmb02",
+  "nom": "jmb02",
+  "alliance": "pol2",
+  "cadeaux": 2,
+  "total": 20,
+  "x": 453,
+  "y": 545,
+  "approx": true,
+  "fin": "2026-12-29T17:02:57Z",
+  "vu": "2026-12-28T22:28:30Z",
+  "img": true,
+  "serveur": 89
  }
 ]
