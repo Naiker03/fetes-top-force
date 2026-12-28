@@ -91,16 +91,32 @@
   "img": true
  },
  {
-  "id": "giba-comandante64125825",
-  "nom": "Comandante64125825",
-  "alliance": "GiBa",
-  "cadeaux": null,
-  "total": 20,
+  "id": "gibn-comandante64125825-1",
   "x": 92,
   "y": 116,
+  "nom": "Comandante64125825",
+  "alliance": "GiBn",
+  "cadeaux": null,
+  "total": 20,
   "approx": true,
   "fin": null,
-  "vu": "2026-12-28T00:44:03Z",
+  "prep": true,
+  "vu": "2026-12-28T00:53:59Z",
+  "img": true
+ },
+ {
+  "id": "gibn-comandante64125825-2",
+  "x": 94,
+  "y": 111,
+  "pret": "2026-12-28T01:46:20Z",
+  "nom": "Comandante64125825",
+  "alliance": "GiBn",
+  "cadeaux": null,
+  "total": 20,
+  "approx": true,
+  "fin": null,
+  "prep": true,
+  "vu": "2026-12-28T00:53:59Z",
   "img": true
  }
 ]
