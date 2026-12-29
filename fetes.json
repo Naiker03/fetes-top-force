@@ -348,5 +348,18 @@
   "fin": "2026-12-30T02:32:20Z",
   "vu": "2026-12-29T03:08:48Z",
   "img": true
+ },
+ {
+  "id": "lno-chazaro10",
+  "nom": "Chazaro10",
+  "alliance": "LNO",
+  "cadeaux": 5,
+  "total": 20,
+  "x": 407,
+  "y": 88,
+  "approx": true,
+  "fin": "2026-12-30T00:38:14Z",
+  "vu": "2026-12-29T03:09:25Z",
+  "img": true
  }
 ]
