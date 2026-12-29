@@ -322,5 +322,18 @@
   "fin": "2026-12-30T01:22:10Z",
   "vu": "2026-12-29T02:47:46Z",
   "img": true
+ },
+ {
+  "id": "wwa-colonelboooom",
+  "nom": "ColonelBoooom",
+  "alliance": "wwa",
+  "cadeaux": 20,
+  "total": 20,
+  "x": 137,
+  "y": 523,
+  "approx": true,
+  "fin": "2026-12-29T20:20:09Z",
+  "vu": "2026-12-29T02:50:31Z",
+  "img": true
  }
 ]
