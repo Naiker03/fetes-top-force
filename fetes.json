@@ -117,19 +117,6 @@
   "img": true
  },
  {
-  "id": "tobi-pottie",
-  "nom": "Pottie",
-  "alliance": "TOBI",
-  "cadeaux": 8,
-  "total": 20,
-  "x": 66,
-  "y": 678,
-  "approx": true,
-  "fin": "2026-12-29T16:18:14Z",
-  "vu": "2026-12-28T20:44:50Z",
-  "img": true
- },
- {
   "id": "s89-ggep-mrvd",
   "nom": "MrVD",
   "alliance": "GGEP",
@@ -308,6 +295,19 @@
   "approx": true,
   "fin": "2026-12-29T19:50:19Z",
   "vu": "2026-12-29T02:39:15Z",
+  "img": true
+ },
+ {
+  "id": "tobi-pottie",
+  "nom": "Pottie",
+  "alliance": "TOBI",
+  "cadeaux": 2,
+  "total": 20,
+  "x": 66,
+  "y": 678,
+  "approx": true,
+  "fin": "2026-12-29T16:18:13Z",
+  "vu": "2026-12-29T02:43:28Z",
   "img": true
  }
 ]
