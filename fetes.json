@@ -309,5 +309,18 @@
   "fin": "2026-12-29T16:18:13Z",
   "vu": "2026-12-29T02:43:28Z",
   "img": true
+ },
+ {
+  "id": "rip-jimknopf",
+  "nom": "JimKnopf",
+  "alliance": "RIP",
+  "cadeaux": 5,
+  "total": 20,
+  "x": 997,
+  "y": 604,
+  "approx": true,
+  "fin": "2026-12-30T01:22:10Z",
+  "vu": "2026-12-29T02:47:46Z",
+  "img": true
  }
 ]
