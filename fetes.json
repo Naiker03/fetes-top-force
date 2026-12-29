@@ -335,5 +335,18 @@
   "fin": "2026-12-29T20:20:09Z",
   "vu": "2026-12-29T02:50:31Z",
   "img": true
+ },
+ {
+  "id": "fft-bradock3",
+  "nom": "Bradock3",
+  "alliance": "FFT",
+  "cadeaux": 15,
+  "total": 20,
+  "x": 293,
+  "y": 95,
+  "approx": true,
+  "fin": "2026-12-30T02:32:20Z",
+  "vu": "2026-12-29T03:08:48Z",
+  "img": true
  }
 ]
